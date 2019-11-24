@@ -13,4 +13,4 @@ Welcome to the React Tutorial Wiki!
 [6.- Composition VS Inheritance](https://github.com/RexusWolf/React-Project-PW/wiki/6.---Composition-VS-Inheritance)  
 [7.- Authors, References and Bibliography](https://github.com/RexusWolf/React-Project-PW/wiki/7.--Authors,-References-and-Bibliography)  
 
-We hope you find useful this tutorial.
+We hope you find this tutorial useful.
