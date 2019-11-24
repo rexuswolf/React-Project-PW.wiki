@@ -3,6 +3,10 @@
 
 
 Welcome to the React Tutorial Wiki!
+
+*Check out what you'll be able to do when you finish the tutorial: https://github.com/RexusWolf/React-Project-PW*
+
+
 ### Index:
 
 [1.- Introduction](https://github.com/RexusWolf/React-Project-PW/wiki/1.--Introduction)  
