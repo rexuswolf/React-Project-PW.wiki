@@ -1,4 +1,4 @@
-This page introduces the concept of state and lifecycle in a React component. You can find a [detailed component API reference here](https://es.reactjs.org/docs/react-component.html).
+This wiki page introduces the concept of state and lifecycle in a React component. You can find a [detailed component API reference here](https://es.reactjs.org/docs/react-component.html).
 
 Consider the ticking clock example from [one of the previous sections](https://github.com/RexusWolf/React-Project-PW/wiki/Rendering-Elements). We have only learned one way to update the UI. We call `ReactDOM.render()` to change the rendered output:
 
