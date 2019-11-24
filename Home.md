@@ -10,7 +10,7 @@ Welcome to the React_Tutorial Wiki!
 [3.- Rendering elements](https://github.com/RexusWolf/React-Project-PW/wiki/3.--Rendering-elements)  
 [4.- Components & Props](https://github.com/RexusWolf/React-Project-PW/wiki/4.--Components-&-Props)  
 [5.- State and Lifecycle](https://github.com/RexusWolf/React-Project-PW/wiki/5.--State-and-lifecycle)  
-[6.- Composition VS Inheritance](https://github.com/RexusWolf/React-Project-PW/wiki/6.--Composition-VS-Inheritance)  
+[6.- Composition VS Inheritance](https://github.com/RexusWolf/React-Project-PW/wiki/6.---Composition-VS-Inheritance)  
 [7.- Authors and References](https://github.com/RexusWolf/React-Project-PW/wiki/7.--Authors-and-References)  
 
 We hope you find useful this tutorial.
