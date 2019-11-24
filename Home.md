@@ -1,7 +1,8 @@
 # React Tutorial
+![](http://www.danielledeveloper.com/wp-content/uploads/2018/04/Reactjs-logo-e1523253944211.png)
+
 
 Welcome to the React_Tutorial Wiki!
-![](http://www.danielledeveloper.com/wp-content/uploads/2018/04/Reactjs-logo-e1523253944211.png)
 ### Index:
 
 [1.- Introduction](https://github.com/RexusWolf/React-Project-PW/wiki/1.--Introduction)  
